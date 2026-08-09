@@ -1,0 +1,25 @@
+numpy
+pandas
+matplotlib
+# svm for clasification
+scikit-learn 
+# face find
+dlib-bin 
+git+https://github.com/ageitgey/face_recognition_models
+setuptools<70.0.0
+
+# for database
+supabase
+# to convert password into hash (security)
+bcrypt
+
+# for QR code generate
+segno
+# for image processing
+pillow
+
+# for web app
+streamlit
+
+librosa
+resemblyzer
