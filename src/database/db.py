@@ -1,12 +1,10 @@
 from src.database.config import supabase
 import bcrypt
 
-
-
 def hash_pass(pwd):
     return bcrypt.hashpw(pwd.encode(), bcrypt.gensalt()).decode()
 
-def check_pass(pwd, hashed):
+def check_pass(pwd, hashed): 
     return bcrypt.checkpw(pwd.encode(), hashed.encode())
 
 
